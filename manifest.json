@@ -1271,7 +1271,7 @@
     "name": "sosl",
     "path": "sosl",
     "repository": "https://github.com/aheber/tree-sitter-sfapex",
-    "revision": "1a4baf203f0bf1b8ab8bcaed3a6ce011a9c1837f"
+    "revision": "06b8d2dc9258066df4139592c876bf5c37ce9fe5"
   },
   {
     "name": "sourcepawn",

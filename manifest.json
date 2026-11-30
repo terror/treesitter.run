@@ -706,7 +706,7 @@
     "name": "just",
     "path": "vendor/tree-sitter-just",
     "repository": "https://github.com/terror/just-lsp",
-    "revision": "744f5767c0e5fe3788382065b9f9c94ccb675e2e"
+    "revision": "b65ff214eac7cdb131c18f4c482f55045640663f"
   },
   {
     "name": "kcl",

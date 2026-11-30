@@ -908,7 +908,7 @@
   {
     "name": "nu",
     "repository": "https://github.com/nushell/tree-sitter-nu",
-    "revision": "0c3f6dfbc30d7713dcbb15b10954f2dee86ef63c"
+    "revision": "5a5f9c25f9c356f703a637bb3658248a29713684"
   },
   {
     "name": "objc",

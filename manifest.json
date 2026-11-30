@@ -331,7 +331,7 @@
   {
     "name": "faust",
     "repository": "https://github.com/khiner/tree-sitter-faust",
-    "revision": "6074204d3511392fd0b9c4fa1cef347ded65b246"
+    "revision": "598a393136ac393839a328e5690c4879d8e040d3"
   },
   {
     "name": "fennel",

@@ -711,7 +711,7 @@
   {
     "name": "kcl",
     "repository": "https://github.com/kcl-lang/tree-sitter-kcl",
-    "revision": "6a5cc921928660cd6756cd6e0d636d9e24ea348e"
+    "revision": "9d104d10d98fe8be2c7a04e8bd91008d59641cdf"
   },
   {
     "name": "kconfig",

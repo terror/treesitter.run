@@ -786,7 +786,7 @@
   {
     "name": "liquidsoap",
     "repository": "https://github.com/savonet/tree-sitter-liquidsoap",
-    "revision": "91ac373040bf680ece3e2eea69735b3c38a3766c"
+    "revision": "270e01c2b590b79d48955df1e02b8431ae9d5356"
   },
   {
     "name": "llvm",

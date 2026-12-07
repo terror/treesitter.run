@@ -1507,7 +1507,7 @@
     "name": "v",
     "path": "tree_sitter_v",
     "repository": "https://github.com/vlang/v-analyzer",
-    "revision": "7801a67d0583371265c2b50258ee3641c14dfdaf"
+    "revision": "1edcc6f0a634c6943cbd9df748fb3c6d5b94c467"
   },
   {
     "name": "vala",

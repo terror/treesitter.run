@@ -276,7 +276,7 @@
   {
     "name": "editorconfig",
     "repository": "https://github.com/ValdezFOmar/tree-sitter-editorconfig",
-    "revision": "492c3fdcdd93edf71d9b40a0953925ad25a89fe2"
+    "revision": "fcbed283f6bf6f4f9f9f3390fc3454f2a25869f4"
   },
   {
     "name": "eds",

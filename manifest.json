@@ -1367,7 +1367,7 @@
   {
     "name": "t32",
     "repository": "https://github.com/xasc/tree-sitter-t32",
-    "revision": "ee52a02aa28820bd01f448f056fa8a20a55ae254"
+    "revision": "d36444f35ca71cc2dbd4c7db6ef872281fafedd1"
   },
   {
     "name": "tablegen",

@@ -761,7 +761,7 @@
   {
     "name": "lean",
     "repository": "https://github.com/Julian/tree-sitter-lean",
-    "revision": "fefc2eff9a83eeb72cda44646709e40e33e09175"
+    "revision": "eb87b4b1387e7962652075f5d1506119a8dfdea4"
   },
   {
     "name": "ledger",

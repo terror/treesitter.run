@@ -1234,7 +1234,7 @@
   {
     "name": "slint",
     "repository": "https://github.com/slint-ui/tree-sitter-slint",
-    "revision": "b22bb31bd1cf1dfc47e7432197a9474b62d05b14"
+    "revision": "0571ad2fddb0079bb5d0dc849a49ca872e21c954"
   },
   {
     "name": "smali",

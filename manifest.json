@@ -1239,7 +1239,7 @@
   {
     "name": "smali",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-smali",
-    "revision": "fdfa6a1febc43c7467aa7e937b87b607956f2346"
+    "revision": "cdf4fd71a6e24cc1da5b1061420f2489fc9e8ff3"
   },
   {
     "name": "smithy",

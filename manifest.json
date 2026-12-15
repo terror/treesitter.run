@@ -1198,7 +1198,7 @@
   {
     "name": "scala",
     "repository": "https://github.com/tree-sitter/tree-sitter-scala",
-    "revision": "c73ee9d3c89f5c93e407eef3e11ee610be2ec831"
+    "revision": "d25364a65370fdee4416774c61a9d56f17cfa2fe"
   },
   {
     "name": "scfg",

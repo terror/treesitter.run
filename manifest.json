@@ -321,7 +321,7 @@
   {
     "name": "erlang",
     "repository": "https://github.com/WhatsApp/tree-sitter-erlang",
-    "revision": "d40106aa0d6077beea08c5e14b901d98ab79d224"
+    "revision": "4719fbf419c55d2487899c4f44e50b61a1b3989d"
   },
   {
     "name": "facility",

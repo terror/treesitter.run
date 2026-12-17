@@ -945,7 +945,7 @@
   {
     "name": "pascal",
     "repository": "https://github.com/Isopod/tree-sitter-pascal",
-    "revision": "3a274dce7346b7d5e3238ff7450e0a45c0701d78"
+    "revision": "576a5c2d1817ae4737e7159e72052eba9f0c6d82"
   },
   {
     "name": "passwd",

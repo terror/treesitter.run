@@ -898,7 +898,7 @@
   {
     "name": "nix",
     "repository": "https://github.com/nix-community/tree-sitter-nix",
-    "revision": "0645c95c47b272f23d15c1e83446973401bd1a53"
+    "revision": "527c06cdd967fd5ad89204057ce9c1b1839b7645"
   },
   {
     "name": "nqc",

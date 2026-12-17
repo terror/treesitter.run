@@ -1392,7 +1392,7 @@
   {
     "name": "templ",
     "repository": "https://github.com/vrischmann/tree-sitter-templ",
-    "revision": "a9f01903f715432c289065fd608806f53523ec3e"
+    "revision": "825362ec1c6974e5403bf1a9f8773a6ad1ecd492"
   },
   {
     "name": "tera",

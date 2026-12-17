@@ -336,7 +336,7 @@
   {
     "name": "fennel",
     "repository": "https://github.com/alexmozaidze/tree-sitter-fennel",
-    "revision": "8c0d338cdb95285eb5d59a70b513ddaae374786c"
+    "revision": "7221fb4f80dd74669e009c2094d6e03ab8c69836"
   },
   {
     "name": "fidl",

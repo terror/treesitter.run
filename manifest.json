@@ -138,7 +138,7 @@
   {
     "name": "circom",
     "repository": "https://github.com/Decurity/tree-sitter-circom",
-    "revision": "75f447fd955ec59082103f7e12fa46953d3f9484"
+    "revision": "2b08e767722ba5474f5ae1d10158f78956602e2a"
   },
   {
     "name": "clojure",

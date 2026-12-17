@@ -648,7 +648,7 @@
   {
     "name": "javadoc",
     "repository": "https://github.com/rmuir/tree-sitter-javadoc",
-    "revision": "d2b4d375f354aa70cd61fad28c62e80dd84e3ad2"
+    "revision": "13287f1ea408d1f3a7f88b7fcc72c2b4e64e3e0f"
   },
   {
     "name": "javascript",

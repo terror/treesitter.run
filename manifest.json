@@ -878,7 +878,7 @@
   {
     "name": "nickel",
     "repository": "https://github.com/nickel-lang/tree-sitter-nickel",
-    "revision": "fd65591d3c7812b0e3e733506f3f08a354a38ea6"
+    "revision": "993603d47173b0b6098f92a4d6a89505f719fec2"
   },
   {
     "name": "nim",

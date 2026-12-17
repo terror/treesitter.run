@@ -1527,7 +1527,7 @@
   {
     "name": "vhdl",
     "repository": "https://github.com/jpt13653903/tree-sitter-vhdl",
-    "revision": "9227191efb27264fd10544936126a26cb21522da"
+    "revision": "2c1f70a3d2fdfb5828fb87d11df58822a1d642bd"
   },
   {
     "name": "vhs",

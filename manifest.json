@@ -194,7 +194,7 @@
   {
     "name": "cuda",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-cuda",
-    "revision": "d58080a327756e4d1d16ec329ba7cb2048f6c6cd"
+    "revision": "6f98196b87558ca047c8242a60e4eb1edfadd045"
   },
   {
     "name": "cue",

@@ -858,7 +858,7 @@
   {
     "name": "mlir",
     "repository": "https://github.com/artagnon/tree-sitter-mlir",
-    "revision": "61036da44777da36e7124962fd78cf7f76b00fde"
+    "revision": "883387b78a17aa5c259753a4bcf78ad26ebe1fae"
   },
   {
     "name": "move",

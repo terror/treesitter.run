@@ -838,7 +838,7 @@
   {
     "name": "matlab",
     "repository": "https://github.com/acristoffers/tree-sitter-matlab",
-    "revision": "1bdb8cf5e73620892a199f659ceb9c06d02e4b2f"
+    "revision": "04fc94a9e317dc012e209b9370ec753e69c89834"
   },
   {
     "name": "menhir",

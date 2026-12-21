@@ -291,7 +291,7 @@
   {
     "name": "elixir",
     "repository": "https://github.com/elixir-lang/tree-sitter-elixir",
-    "revision": "2dbaf8faffd060ae5adf5d7bddcdcd66597b7093"
+    "revision": "8361af680e6a25bd0cf2467f9134e452592fe841"
   },
   {
     "name": "elm",

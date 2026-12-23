@@ -1397,7 +1397,7 @@
   {
     "name": "tera",
     "repository": "https://github.com/uncenter/tree-sitter-tera",
-    "revision": "5fff1363a3e474765ee8dfd546630c2a8a7c6cc4"
+    "revision": "72c5edefc3cb0a1be52a5722dc1daf5e1dab0629"
   },
   {
     "name": "terraform",

@@ -447,7 +447,7 @@
   {
     "name": "glimmer-typescript",
     "repository": "https://github.com/NullVoxPopuli/tree-sitter-glimmer-typescript",
-    "revision": "12d98944c1d5077b957cbdb90d663a7c4d50118c"
+    "revision": "d4485f6d69392428cd8bbb4cbc035ddea5520ad5"
   },
   {
     "name": "glsl",

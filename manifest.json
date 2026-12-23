@@ -265,7 +265,7 @@
   {
     "name": "earthfile",
     "repository": "https://github.com/glehmann/tree-sitter-earthfile",
-    "revision": "5baef88717ad0156fd29a8b12d0d8245bb1096a8"
+    "revision": "19724a996d344665aac0a3901badb2e278796bf7"
   },
   {
     "name": "ebnf",

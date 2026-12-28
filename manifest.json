@@ -1598,7 +1598,7 @@
   {
     "name": "yaml",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-yaml",
-    "revision": "a1c4812a73ec5e089de8e441fdea3a921e8d5079"
+    "revision": "aac6d687dae4391131dfb1cc5eb002c21bb34a44"
   },
   {
     "name": "yang",

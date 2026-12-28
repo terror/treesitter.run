@@ -992,7 +992,7 @@
   {
     "name": "poe-filter",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-poe-filter",
-    "revision": "205a7d576984feb38a9fc2d8cfe729617f9e0548"
+    "revision": "35e76c088bff92eafcd7e07400a50a001ffc24b8"
   },
   {
     "name": "pony",

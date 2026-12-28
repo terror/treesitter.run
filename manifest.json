@@ -987,7 +987,7 @@
   {
     "name": "po",
     "repository": "https://github.com/erasin/tree-sitter-po",
-    "revision": "bd860a0f57f697162bf28e576674be9c1500db5e"
+    "revision": "c817fb7e7705d3228cdb70991d8839f727afd2b1"
   },
   {
     "name": "poe-filter",

@@ -537,7 +537,7 @@
   {
     "name": "hare",
     "repository": "https://github.com/amaanq/tree-sitter-hare",
-    "revision": "eed7ddf6a66b596906aa8ca3d40521b8278adc6f"
+    "revision": "7425b8cfc2fa6eb97be955e4e1303a46b1ea21da"
   },
   {
     "name": "haskell",

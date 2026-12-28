@@ -796,7 +796,7 @@
   {
     "name": "lua",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-lua",
-    "revision": "10fe0054734eec83049514ea2e718b2a56acd0c9"
+    "revision": "2eb7203be0ef826d96b097b9d144a5f0ddb71b15"
   },
   {
     "name": "luadoc",

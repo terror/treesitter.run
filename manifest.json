@@ -801,7 +801,7 @@
   {
     "name": "luadoc",
     "repository": "https://github.com/amaanq/tree-sitter-luadoc",
-    "revision": "873612aadd3f684dd4e631bdf42ea8990c57634e"
+    "revision": "b84cf3d64fc406ae155ba421bbcaf507b1e6f059"
   },
   {
     "name": "luap",

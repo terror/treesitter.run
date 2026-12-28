@@ -1306,7 +1306,7 @@
   {
     "name": "starlark",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-starlark",
-    "revision": "5654e4512e83f3a3f7dfab3de80715c1e2eea4a4"
+    "revision": "33d5e6747c8fa209e2a25e4e4b23fcc560759b8c"
   },
   {
     "name": "strace",

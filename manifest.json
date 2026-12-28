@@ -573,7 +573,7 @@
   {
     "name": "hlsl",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-hlsl",
-    "revision": "bab9111922d53d43668fabb61869bec51bbcb915"
+    "revision": "5df514dff95c2af6ddafb75b7daafc524b4f4adc"
   },
   {
     "name": "hocon",

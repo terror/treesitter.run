@@ -178,7 +178,7 @@
   {
     "name": "cpp",
     "repository": "https://github.com/tree-sitter/tree-sitter-cpp",
-    "revision": "c009222808634c1014f82438d4883753516a2c24"
+    "revision": "70095df84e82f9d022ed884aaf6d002dca0cc11d"
   },
   {
     "name": "css",

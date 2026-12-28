@@ -158,7 +158,7 @@
   {
     "name": "commonlisp",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-commonlisp",
-    "revision": "32323509b3d9fe96607d151c2da2c9009eb13a2f"
+    "revision": "5d54a8acf5917fda6457dc563c5d06eb1945e9db"
   },
   {
     "name": "cooklang",

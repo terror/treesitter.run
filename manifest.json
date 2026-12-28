@@ -633,7 +633,7 @@
   {
     "name": "ispc",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-ispc",
-    "revision": "ba1bb38ac8ddfa6aa7571cbfe9b4d029f7f77447"
+    "revision": "2beea753511cffdab5a8a35d308029a7fc1ed7f6"
   },
   {
     "name": "janet-simple",

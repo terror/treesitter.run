@@ -68,7 +68,7 @@
   {
     "name": "bicep",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-bicep",
-    "revision": "bff59884307c0ab009bd5e81afd9324b46a6c0f9"
+    "revision": "77ee75bdaee080f3622251ca172aba223aeab8bd"
   },
   {
     "name": "bitbake",

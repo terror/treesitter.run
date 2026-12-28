@@ -507,7 +507,7 @@
   {
     "name": "graphql",
     "repository": "https://github.com/joowani/tree-sitter-graphql",
-    "revision": "b1d368c339806d971818a4ca2099763a6c561f56"
+    "revision": "53ca05c707af1d1d01185452378006881815a203"
   },
   {
     "name": "gren",

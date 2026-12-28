@@ -173,7 +173,7 @@
   {
     "name": "cpon",
     "repository": "https://github.com/amaanq/tree-sitter-cpon",
-    "revision": "594289eadfec719198e560f9d7fd243c4db678d5"
+    "revision": "7e33868517039c00a8f0bb3821838b7714e75b78"
   },
   {
     "name": "cpp",

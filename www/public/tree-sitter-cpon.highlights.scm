@@ -1,6 +1,4 @@
 ; Literals
-
-(string) @string
 (escape_sequence) @string.escape
 
 (hex_blob
@@ -15,36 +13,45 @@
   "d" @character.special
   (_) @string.special)
 
-(_ key: (_) @label)
-
 (number) @number
 
 (float) @float
+
+(_
+  key: (_) @label)
+
+(string) @string
 
 (boolean) @boolean
 
 (null) @constant.builtin
 
 ; Punctuation
-
 [
   ","
   ":"
 ] @punctuation.delimiter
 
-[ "{" "}" ] @punctuation.bracket
+[
+  "{"
+  "}"
+] @punctuation.bracket
 
-[ "[" "]" ] @punctuation.bracket
+[
+  "["
+  "]"
+] @punctuation.bracket
 
-[ "<" ">" ] @punctuation.bracket
+[
+  "<"
+  ">"
+] @punctuation.bracket
 
-(("\"" @conceal)
- (#set! conceal ""))
+("\"" @conceal
+  (#set! conceal ""))
 
 ; Comments
-
-(comment) @comment @spell
+(comment) @spell @comment
 
 ; Errors
-
 (ERROR) @error

@@ -1048,7 +1048,7 @@
   {
     "name": "puppet",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-puppet",
-    "revision": "15f192929b7d317f5914de2b4accd37b349182a6"
+    "revision": "cf3b0958b8faae1017ddf41272eace2f679853c1"
   },
   {
     "name": "purescript",

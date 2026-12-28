@@ -776,7 +776,7 @@
   {
     "name": "linkerscript",
     "repository": "https://github.com/amaanq/tree-sitter-linkerscript",
-    "revision": "f99011a3554213b654985a4b0a65b3b032ec4621"
+    "revision": "827f02d40fb2da27815d68bb6b9687aff543e6b5"
   },
   {
     "name": "liquid",

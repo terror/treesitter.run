@@ -1058,7 +1058,7 @@
   {
     "name": "pymanifest",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-pymanifest",
-    "revision": "debbdb83fe6356adc7261c41c69b45ba49c97294"
+    "revision": "928d5a81de4a36f9fa35564cb560319dc0a6e349"
   },
   {
     "name": "python",

@@ -457,7 +457,7 @@
   {
     "name": "gn",
     "repository": "https://github.com/amaanq/tree-sitter-gn",
-    "revision": "bc06955bc1e3c9ff8e9b2b2a55b38b94da923c05"
+    "revision": "e5eb1fcb6808c24cbbd5849330bc136febe00c08"
   },
   {
     "name": "gnuplot",

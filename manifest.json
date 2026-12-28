@@ -1148,7 +1148,7 @@
   {
     "name": "rescript",
     "repository": "https://github.com/rescript-lang/tree-sitter-rescript",
-    "revision": "d93f5cb4187bc233e8d76d2b19f4a2fe3084bce7"
+    "revision": "d23cd687d509a5f8adeda8207bae71f704da7c5b"
   },
   {
     "name": "rifleconf",

@@ -1608,7 +1608,7 @@
   {
     "name": "yuck",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-yuck",
-    "revision": "e877f6ade4b77d5ef8787075141053631ba12318"
+    "revision": "ef16b258ed48d6d8d630568417726bd4d1cd3c28"
   },
   {
     "name": "zig",

@@ -821,7 +821,7 @@
   {
     "name": "make",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-make",
-    "revision": "70613f3d812cbabbd7f38d104d60a409c4008b43"
+    "revision": "b96175ccd8f5419a1b781db4551b19bce7540f5a"
   },
   {
     "name": "markdown",

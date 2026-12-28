@@ -382,7 +382,7 @@
   {
     "name": "func",
     "repository": "https://github.com/amaanq/tree-sitter-func",
-    "revision": "f780ca55e65e7d7360d0229331763e16c452fc98"
+    "revision": "ca78b0af32a4b68b0ec973b783deba3681005f40"
   },
   {
     "name": "gap",

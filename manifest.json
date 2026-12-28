@@ -239,7 +239,7 @@
   {
     "name": "diff",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-diff",
-    "revision": "ada384ac7bfc1307f32de474620120add29998fb"
+    "revision": "3f1a49f4033c037654cae6c5826d0d4a447f53cc"
   },
   {
     "name": "disassembly",

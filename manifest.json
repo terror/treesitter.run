@@ -1301,7 +1301,7 @@
   {
     "name": "ssh-config",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-ssh-config",
-    "revision": "0c35b243392268f48fd096607da192d76c843398"
+    "revision": "789b937047dcf03695f15a9aa50eaab8b3e50684"
   },
   {
     "name": "starlark",

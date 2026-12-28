@@ -1552,7 +1552,7 @@
   {
     "name": "vue",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-vue",
-    "revision": "7505e166fa2bf15dd58baa74015ec31c815fbbcc"
+    "revision": "8b28a02df3165b67723067d744b0c8987a6335ea"
   },
   {
     "name": "wgsl",

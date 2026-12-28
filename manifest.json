@@ -1486,7 +1486,7 @@
   {
     "name": "ungrammar",
     "repository": "https://github.com/Philipp-M/tree-sitter-ungrammar",
-    "revision": "debd26fed283d80456ebafa33a06957b0c52e451"
+    "revision": "802eabc21601af9041b6e5541ccfe17d5c0124f3"
   },
   {
     "name": "unison",

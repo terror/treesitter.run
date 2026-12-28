@@ -73,7 +73,7 @@
   {
     "name": "bitbake",
     "repository": "https://github.com/amaanq/tree-sitter-bitbake",
-    "revision": "9e1af186266318c15899a35cb4f44feb3e1215dc"
+    "revision": "c5db6f3f34a237665ae5fe307055434cfb7c0e0d"
   },
   {
     "name": "blade",

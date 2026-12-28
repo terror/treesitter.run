@@ -608,7 +608,7 @@
   {
     "name": "hyprlang",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-hyprlang",
-    "revision": "cecd6b748107d9da1f7b4ca03ef95f1f71d93b8f"
+    "revision": "e4f30407068eb1d1a077822668bb3f2add888124"
   },
   {
     "name": "idl",

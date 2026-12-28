@@ -1372,7 +1372,7 @@
   {
     "name": "tablegen",
     "repository": "https://github.com/amaanq/tree-sitter-tablegen",
-    "revision": "b1170880c61355aaf38fc06f4af7d3c55abdabc4"
+    "revision": "e8c5d3179dbbe63b6d00e1d32b7e4b2ac90284b6"
   },
   {
     "name": "tact",

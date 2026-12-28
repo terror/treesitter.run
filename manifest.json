@@ -940,7 +940,7 @@
   {
     "name": "odin",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-odin",
-    "revision": "d2ca8efb4487e156a60d5bd6db2598b872629403"
+    "revision": "54fe83bd6a255604c020183ea0b3a1703878a23c"
   },
   {
     "name": "pascal",

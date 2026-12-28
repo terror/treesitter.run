@@ -133,7 +133,7 @@
   {
     "name": "chatito",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-chatito",
-    "revision": "c0ed82c665b732395073f635c74c300f09530a7f"
+    "revision": "39cd55e87610010871db30e4bdad2cf312d858bd"
   },
   {
     "name": "circom",

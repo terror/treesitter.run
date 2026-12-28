@@ -452,7 +452,7 @@
   {
     "name": "glsl",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-glsl",
-    "revision": "24a6c8ef698e4480fecf8340d771fbcb5de8fbb4"
+    "revision": "efcc73be71fbe9aca568b6d0caf78c1db5c2404b"
   },
   {
     "name": "gn",

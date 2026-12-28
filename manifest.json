@@ -1007,7 +1007,7 @@
   {
     "name": "printf",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-printf",
-    "revision": "ec4e5674573d5554fccb87a887c97d4aec489da7"
+    "revision": "0337b66c02d8c931ac7cf6b186d0a0f78f99dbd8"
   },
   {
     "name": "prisma",

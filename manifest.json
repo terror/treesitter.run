@@ -118,7 +118,7 @@
   {
     "name": "cairo",
     "repository": "https://github.com/amaanq/tree-sitter-cairo",
-    "revision": "6238f609bea233040fe927858156dee5515a0745"
+    "revision": "44353aae5424b6d2d9e4bd453c82ab9ef884ad9e"
   },
   {
     "name": "capnp",

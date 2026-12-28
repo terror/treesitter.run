@@ -1562,7 +1562,7 @@
   {
     "name": "wgsl-bevy",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-wgsl-bevy",
-    "revision": "d9306a798ede627001a8e5752f775858c8edd7e4"
+    "revision": "8bd107581a1df765ba609504a8f5def81cc6d7b3"
   },
   {
     "name": "wing",

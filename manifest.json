@@ -462,7 +462,7 @@
   {
     "name": "gnuplot",
     "repository": "https://github.com/dpezto/tree-sitter-gnuplot",
-    "revision": "98a8f48297ae34b9d9b47db46d35e4bda3e3fb23"
+    "revision": "6822dfbc7dcfec92f0fb9d8cd2ba4e18b18ad419"
   },
   {
     "name": "go",

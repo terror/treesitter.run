@@ -1,10 +1,13 @@
-(option . _ @keyword)
+(option
+  .
+  _ @keyword)
 
 (option
   ("no-" @variable.parameter)?
   (name) @variable.parameter)
 
-(string (content) @string)
+(string
+  (content) @string)
 
 [
   (value)
@@ -42,6 +45,10 @@
 
 "!" @punctuation.special
 
-[ "\"" "'" "," ] @punctuation.delimiter
+[
+  "\""
+  "'"
+  ","
+] @punctuation.delimiter
 
 (comment) @comment

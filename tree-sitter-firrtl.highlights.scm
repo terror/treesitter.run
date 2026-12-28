@@ -1,30 +1,26 @@
 ; Namespaces
+(circuit
+  (identifier) @namespace)
 
-(circuit (identifier) @namespace)
-
-(module (identifier) @namespace)
+(module
+  (identifier) @namespace)
 
 ; Types
-
 ((identifier) @type
   (#lua-match? @type "^[A-Z][A-Za-z0-9_$]*$"))
 
 ; Keywords
-
 [
   "circuit"
   "module"
   "extmodule"
-
   "flip"
   "parameter"
   "reset"
   "wire"
-
   "cmem"
   "smem"
   "mem"
-
   "reg"
   "with"
   "mport"
@@ -34,41 +30,33 @@
   "is"
   "invalid"
   "skip"
-
   "infer"
   "read"
   "write"
   "rdwr"
 ] @keyword
 
-[
-  "defname"
-] @keyword.variable
+"defname" @keyword.variable
 
 ; Qualifiers
-
 (qualifier) @type.qualifier
 
 ; Storageclasses
-
 [
   "input"
   "output"
 ] @storageclass
 
 ; Conditionals
-
 [
   "when"
   "else"
 ] @conditional
 
 ; Annotations
-
 (info) @annotation
 
 ; Builtins
-
 [
   "stop"
   "printf"
@@ -91,7 +79,6 @@
 ] @type.builtin
 
 ; Fields
-
 [
   "data-type"
   "depth"
@@ -106,33 +93,44 @@
 ((field_id) @field
   (#set! "priority" 105))
 
-(port (identifier) @field)
+(port
+  (identifier) @field)
 
-(wire (identifier) @field)
+(wire
+  (identifier) @field)
 
-(cmem (identifier) @field)
+(cmem
+  (identifier) @field)
 
-(smem (identifier) @field)
+(smem
+  (identifier) @field)
 
-(memory (identifier) @field)
+(memory
+  (identifier) @field)
 
-(register (identifier) @field)
+(register
+  (identifier) @field)
 
 ; Parameters
+(primitive_operation
+  (identifier) @parameter)
 
-(primitive_operation (identifier) @parameter)
+(mux
+  (identifier) @parameter)
 
-(mux (identifier) @parameter)
-(printf (identifier) @parameter)
-(reset (identifier) @parameter)
-(stop (identifier) @parameter)
+(printf
+  (identifier) @parameter)
+
+(reset
+  (identifier) @parameter)
+
+(stop
+  (identifier) @parameter)
 
 ; Variables
-
 (identifier) @variable
 
 ; Operators
-
 (primop) @keyword.operator
 
 [
@@ -145,7 +143,6 @@
 ] @operator
 
 ; Literals
-
 [
   (uint)
   (number)
@@ -166,14 +163,25 @@
 ] @constant.builtin
 
 ; Punctuation
+[
+  "{"
+  "}"
+] @punctuation.bracket
 
-[ "{" "}" ] @punctuation.bracket
+[
+  "["
+  "]"
+] @punctuation.bracket
 
-[ "[" "]" ] @punctuation.bracket
+[
+  "<"
+  ">"
+] @punctuation.bracket
 
-[ "<" ">" ] @punctuation.bracket
-
-[ "(" ")" ] @punctuation.bracket
+[
+  "("
+  ")"
+] @punctuation.bracket
 
 [
   ","
@@ -182,10 +190,13 @@
 ] @punctuation.delimiter
 
 ; Comments
-
 (comment) @comment @spell
 
-["=>" "<=" "="] @operator
+[
+  "=>"
+  "<="
+  "="
+] @operator
 
 ; Error
 (ERROR) @error

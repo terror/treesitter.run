@@ -1337,7 +1337,7 @@
   {
     "name": "svelte",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-svelte",
-    "revision": "ae5199db47757f785e43a14b332118a5474de1a2"
+    "revision": "15fc6d113b0ce365275981502b5b360aeb96eb9e"
   },
   {
     "name": "sway",

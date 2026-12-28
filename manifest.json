@@ -346,7 +346,7 @@
   {
     "name": "firrtl",
     "repository": "https://github.com/amaanq/tree-sitter-firrtl",
-    "revision": "8503d3a0fe0f9e427863cb0055699ff2d29ae5f5"
+    "revision": "ca41b40915c69079c36242eaa45849201c53e89e"
   },
   {
     "name": "fish",

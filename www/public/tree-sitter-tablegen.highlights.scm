@@ -1,13 +1,10 @@
 ; Preprocs
-
 (preprocessor_directive) @preproc
 
 ; Includes
-
 "include" @include
 
 ; Keywords
-
 [
   "assert"
   "class"
@@ -20,12 +17,9 @@
   "defvar"
 ] @keyword
 
-[
-  "in"
-] @keyword.operator
+"in" @keyword.operator
 
 ; Conditionals
-
 [
   "if"
   "else"
@@ -33,24 +27,18 @@
 ] @conditional
 
 ; Repeats
-
-[
-  "foreach"
-] @repeat
+"foreach" @repeat
 
 ; Variables
-
 (identifier) @variable
 
 (var) @tag ; need something more suitable, but nothing fits as "correctly" as @tag, maybe @variable.builtin
 
 ; Parameters
-
-(template_arg (identifier) @parameter)
-
+(template_arg
+  (identifier) @parameter)
 
 ; Types
-
 (type) @type
 
 [
@@ -63,27 +51,39 @@
   "code"
 ] @type.builtin
 
-(class name: (identifier) @type)
+(class
+  name: (identifier) @type)
 
-(multiclass name: (identifier) @type)
+(multiclass
+  name: (identifier) @type)
 
-(def name: (value (_) @type))
+(def
+  name: (value
+    (_) @type))
 
-(defm name: (value (_) @type))
+(defm
+  name: (value
+    (_) @type))
 
-(defset name: (identifier) @type)
+(defset
+  name: (identifier) @type)
 
-(parent_class_list (identifier) @type (value (_) @type)?)
+(parent_class_list
+  (identifier) @type
+  (value
+    (_) @type)?)
 
-(anonymous_record (identifier) @type)
+(anonymous_record
+  (identifier) @type)
 
-(anonymous_record (value (_) @type))
+(anonymous_record
+  (value
+    (_) @type))
 
 ((identifier) @type
   (#lua-match? @type "^_*[A-Z][A-Z0-9_]+$"))
 
 ; Fields
-
 (instruction
   (identifier) @field)
 
@@ -91,7 +91,6 @@
   (identifier) @field)
 
 ; Functions
-
 ([
   (bang_operator)
   (cond_operator)
@@ -99,7 +98,6 @@
   (#set! "priority" 105))
 
 ; Operators
-
 [
   "="
   "#"
@@ -109,7 +107,6 @@
 ] @operator
 
 ; Literals
-
 (string) @string
 
 (code) @string.special
@@ -121,14 +118,25 @@
 (uninitialized_value) @constant.builtin
 
 ; Punctuation
+[
+  "{"
+  "}"
+] @punctuation.bracket
 
-[ "{" "}" ] @punctuation.bracket
+[
+  "["
+  "]"
+] @punctuation.bracket
 
-[ "[" "]" ] @punctuation.bracket
+[
+  "("
+  ")"
+] @punctuation.bracket
 
-[ "(" ")" ] @punctuation.bracket
-
-[ "<" ">" ] @punctuation.bracket
+[
+  "<"
+  ">"
+] @punctuation.bracket
 
 [
   "."
@@ -136,21 +144,16 @@
   ";"
 ] @punctuation.delimiter
 
-[
- "!"
-] @punctuation.special
+"!" @punctuation.special
 
 ; Comments
-
 [
   (comment)
   (multiline_comment)
 ] @comment @spell
 
-
 ((comment) @preproc
   (#lua-match? @preproc "^.*RUN"))
 
 ; Errors
-
 (ERROR) @error

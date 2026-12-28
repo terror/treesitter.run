@@ -1128,7 +1128,7 @@
   {
     "name": "readline",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-readline",
-    "revision": "6b744c527aebd12e46a5ecb3aebdb8d621a8e83e"
+    "revision": "baea3ae0fd0cc2b48aea59c80208e0c3b72b806c"
   },
   {
     "name": "regex",

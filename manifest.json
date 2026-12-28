@@ -1537,7 +1537,7 @@
   {
     "name": "vim",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-vim",
-    "revision": "3092fcd99eb87bbd0fc434aa03650ba58bd5b43b"
+    "revision": "ba41904fb44cf53e4ca8bc0ea93715c55ad02b74"
   },
   {
     "name": "vimdoc",

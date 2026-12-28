@@ -806,7 +806,7 @@
   {
     "name": "luap",
     "repository": "https://github.com/amaanq/tree-sitter-luap",
-    "revision": "c134aaec6acf4fa95fe4aa0dc9aba3eacdbbe55a"
+    "revision": "ccdc36e82e9fc2dc483320f4111f53f7162755f6"
   },
   {
     "name": "luau",

@@ -868,7 +868,7 @@
   {
     "name": "nasm",
     "repository": "https://github.com/naclsn/tree-sitter-nasm",
-    "revision": "d1b3638d017f2a8585e26dcfc66fe1df94185e30"
+    "revision": "55d89723f787be90ed185ac1a8a6ac26fa56670e"
   },
   {
     "name": "nginx",

@@ -552,7 +552,7 @@
   {
     "name": "hcl",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-hcl",
-    "revision": "64ad62785d442eb4d45df3a1764962dafd5bc98b"
+    "revision": "9c8e6739c93bc061538b7b5d47bd962d1cf0ff4b"
   },
   {
     "name": "heex",

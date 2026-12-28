@@ -1413,7 +1413,7 @@
   {
     "name": "thrift",
     "repository": "https://github.com/duskmoon314/tree-sitter-thrift",
-    "revision": "68fd0d80943a828d9e6f49c58a74be1e9ca142cf"
+    "revision": "b7b91859ecdb8e356f453f712ec04220691cec29"
   },
   {
     "name": "tiger",

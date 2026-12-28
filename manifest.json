@@ -721,7 +721,7 @@
   {
     "name": "kdl",
     "repository": "https://github.com/amaanq/tree-sitter-kdl",
-    "revision": "e8ff98a113e175b84b92ec2096820517c1e10a66"
+    "revision": "d3943eaa8c4d200e1cd16b3b933f69f69f84bb82"
   },
   {
     "name": "kitty",

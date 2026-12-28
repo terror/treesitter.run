@@ -1481,7 +1481,7 @@
   {
     "name": "udev",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-udev",
-    "revision": "2fcb563a4d56a6b8e8c129252325fc6335e4acbf"
+    "revision": "f09eda10b15d55620497d788c039a5828c7fd4aa"
   },
   {
     "name": "ungrammar",

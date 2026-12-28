@@ -853,7 +853,7 @@
   {
     "name": "meson",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-meson",
-    "revision": "3c4304db4aca0498c5c6e238b5e1c0050bd986da"
+    "revision": "6142ade1993c5ba4f4eaea28a58d08056177063c"
   },
   {
     "name": "mlir",

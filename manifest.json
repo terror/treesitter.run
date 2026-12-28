@@ -502,7 +502,7 @@
   {
     "name": "gpg-config",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-gpg-config",
-    "revision": "4024eb268c59204280f8ac71ef146b8ff5e737f6"
+    "revision": "95271efb4dd6dbfc6d9a487da9995b4b93a06ce6"
   },
   {
     "name": "graphql",

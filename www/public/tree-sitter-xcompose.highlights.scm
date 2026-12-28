@@ -4,14 +4,32 @@
 
 "include" @keyword
 
-[ (modifier) "None" ] @function
+[
+  (modifier)
+  "None"
+] @function
 
-[ (octal) (hex) ] @number
+[
+  (octal)
+  (hex)
+] @number
 
-[ "%L" "%H" "%S" ] @string.special
+[
+  "%L"
+  "%H"
+  "%S"
+] @string.special
 
-[ "!" "~" ] @operator
+[
+  "!"
+  "~"
+] @operator
 
-[ ":" "<" ">" "\"" ] @punctuation.delimiter
+[
+  ":"
+  "<"
+  ">"
+  "\""
+] @punctuation.delimiter
 
 (comment) @comment

@@ -1296,7 +1296,7 @@
   {
     "name": "squirrel",
     "repository": "https://github.com/amaanq/tree-sitter-squirrel",
-    "revision": "072c969749e66f000dba35a33c387650e203e96e"
+    "revision": "694541d9c55ccd4356094ed341fb1ad7cc0f474c"
   },
   {
     "name": "ssh-config",

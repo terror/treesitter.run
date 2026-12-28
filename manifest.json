@@ -98,7 +98,7 @@
   {
     "name": "c",
     "repository": "https://github.com/tree-sitter/tree-sitter-c",
-    "revision": "b780e47fc780ddc8da13afa35a3f4ed5c157823d"
+    "revision": "d15369af3cb6031badc69eb02c809f5894bd6234"
   },
   {
     "name": "c-sharp",

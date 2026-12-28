@@ -1078,7 +1078,7 @@
   {
     "name": "qmldir",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-qmldir",
-    "revision": "6b2b5e41734bd6f07ea4c36ac20fb6f14061c841"
+    "revision": "971f59115a1fdffeb88885eb3d5cced516e6f6d5"
   },
   {
     "name": "qmljs",

@@ -955,7 +955,7 @@
   {
     "name": "pem",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-pem",
-    "revision": "e525b177a229b1154fd81bc0691f943028d9e685"
+    "revision": "e4687f12f35fc12d3425d673066646ec6cb86c1d"
   },
   {
     "name": "php",

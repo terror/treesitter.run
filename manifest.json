@@ -997,7 +997,7 @@
   {
     "name": "pony",
     "repository": "https://github.com/amaanq/tree-sitter-pony",
-    "revision": "73ff874ae4c9e9b45462673cbc0a1e350e2522a7"
+    "revision": "222ee20cd1d8dc08fc07a5309137181f26f110b6"
   },
   {
     "name": "powershell",

@@ -1433,7 +1433,7 @@
   {
     "name": "toml",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-toml",
-    "revision": "64b56832c2cffe41758f28e05c756a3a98d16f41"
+    "revision": "3aed5691e5643ab85f524a36a3f9c825d3c89a4f"
   },
   {
     "name": "tsv",

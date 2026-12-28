@@ -417,7 +417,7 @@
   {
     "name": "gitattributes",
     "repository": "https://github.com/tree-sitter-grammars/tree-sitter-gitattributes",
-    "revision": "8aa2846322d8d4f0711156418a51edcb149ff66a"
+    "revision": "7f48311d6b1a83c1a1f5a0c16f7b36e13002ca30"
   },
   {
     "name": "gitcommit",
